@@ -1,0 +1,244 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #7bbbec;
+    color: white;
+    padding: 15px 30px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    height: 50vh;
+    background: #0a6ebd;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero button {
+    padding: 12px 25px;
+    border: none;
+    background: white;
+    color: #0a6ebd;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background: #f4f4f4;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.stat {
+    margin: 15px;
+}
+
+.stat h2 {
+    color: #0a6ebd;
+    font-size: 40px;
+    margin: 0;
+}
+
+.stat p {
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.services-preview {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.service-card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.service-card {
+    color: #0a6ebd;
+}
+
+.service-card {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: white;
+    background: #0a6ebd;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.services {
+    padding: 50px;
+    text-align: center;
+}
+
+.services h1 {
+    margin-bottom: 10px;
+    color: #0a4d68;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+footer {
+    background-color: #7bbbec;
+    text-align: center;
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+.doctors {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.doctors h1 {
+    color: #0a4d68;
+    margin-bottom: 10px;
+}
+
+.doctors-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.doctor-card img {
+width: 100%;
+border-radius: 50%;
+height: 250px;
+object-fit: cover;
+margin-bottom: 5px;
+}
+
+.doctor-card h3 {
+    color: #0a6ebd;
+    margin-bottom: 5px;
+}
+
+.doctor-card p {
+    font-weight: bold;
+    color: #555;
+}
+
+.doctor-card:hover {
+    transform: translateY(-5px);
+}
+
+.appointment {
+    padding: 50px 20px;
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+}
+
+.appointment h1 {
+    color: #0a4d68;
+    margin-bottom: 10px;
+}
+
+.appointment form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.appointment input, .appointment select, .appointment textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.appointment button {
+    padding: 15px;
+    background-color: #0a6ebd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.appointment button:hover {
+    background-color: #094a91;
+}
+
+.about {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.about h1 {
+    color: #0a4d68;
+    margin-bottom: 20px;
+}
+
+.about-content {
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.about-text {
+    max-width: 500px;
+    text-align: left;
+}
+
+.about-text h2 {
+    color: #0a6ebd;
+    margin-top: 20px;
+}
+
+.about-text p {
+    margin-top: 10px;
+    line-height: 1.6;
+    color: #555;
+}
